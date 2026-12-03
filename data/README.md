@@ -1,13 +1,49 @@
 # Dataset Overview
 
-- **Total Volume:** 2,661 images
-- **Classes (3):**
-  - `none`: 1,164 images (bare/damaged skin, traffic signs, billboards, blank walls, noise)
-  - `tats`: 802 images (permanent body ink, linework, pigmentation)
-  - `street_art`: 695 images (murals, spray paint on urban surfaces, and objects)
-- **Sources:** Roboflow Universe public datasets and original self-collected captures.
-- **Splits (80 / 10 / 10):**
-  - **Train:** 2,128 images (931 `none`, 641 `tats`, 556 `street_art`)
-  - **Validation:** 265 images (116 `none`, 80 `tats`, 69 `street_art`)
-  - **Test:** 268 images (117 `none`, 81 `tats`, 70 `street_art`)
-- **Preprocessing:** All images normalized to ImageNet statistics and resized to 224x224 pixels.
+## Dataset Composition
+
+- Total Volume: 13,611 images
+- Original Blueprint Dataset: 2,661 images
+- Final dataset expanded to increase visual diversity and improve model generalization.
+
+## Classification Categories
+
+- `none`: Traffic signs, billboards, clothing prints, bare skin, and unrelated imagery.
+- `tats`: Tattoos, permanent body ink, linework, and pigmentation on human skin.
+- `street_art`: Graffiti, murals, spray paint, and urban artwork.
+
+## Data Sources
+
+- Roboflow Universe
+- Kaggle
+- Zenodo
+- Personally captured images
+
+## Dataset Split
+
+| Dataset | Images | Percentage |
+|---|---:|---:|
+| Training | 10,887 | 80% |
+| Validation | 1,362 | 10% |
+| Testing | 1,362 | 10% |
+| Total | 13,611 | 100% |
+
+The validation and testing datasets each contain 454 images per classification category.
+
+## Data Preparation and Preprocessing
+
+- Images organized into three labeled class folders.
+- Input dimensions of 224x224 pixels.
+- RGB image conversion.
+- ImageNet normalization.
+- Random resized cropping during training.
+- Random horizontal flipping.
+- Random rotation up to 15 degrees.
+- Color jitter for brightness, contrast, and saturation.
+
+## Dataset Limitations
+
+Visual similarities between tattoos, street art, and unrelated artwork can contribute to incorrect classifications. Complex backgrounds and small tattoos remain challenging for whole-image classification.
+
+Future improvements include expanding the dataset with more challenging examples and exploring object detection techniques.
+
