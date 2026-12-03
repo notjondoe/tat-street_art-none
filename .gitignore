@@ -216,3 +216,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project datasets
+/dataset_split/
+
+# Trained model checkpoints
+*.pth
+*.pt
+
+# Local video recordings
+*.mp4
+
+# Local demonstration images
+/demo_images/
+/demo_failure_cases/
