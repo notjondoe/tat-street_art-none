@@ -1,0 +1,13 @@
+Accuracy: 0.9714
+Model Size: 90.01 MB
+Avg CPU Latency: 35.35 ms/image
+
+              precision    recall  f1-score   support
+
+        none     0.9527    0.9758    0.9641       454
+  street_art     0.9730    0.9515    0.9621       454
+        tats     0.9890    0.9868    0.9879       454
+
+    accuracy                         0.9714      1362
+   macro avg     0.9715    0.9714    0.9714      1362
+weighted avg     0.9715    0.9714    0.9714      1362
