@@ -34,7 +34,7 @@ These datasets provide challenging negative samples, including traffic signs, bi
 | Facial Skin Condition Dataset | Kaggle - unidpro | [Dataset](https://www.kaggle.com/datasets/unidpro/facial-skin-condition-dataset) |
 | Cityscape Dataset | Kaggle - electraawais | [Dataset](https://www.kaggle.com/datasets/electraawais/cityscape-dataset) |
 | Best Artworks of All Time | Kaggle - ikarus777 | [Dataset](https://www.kaggle.com/datasets/ikarus777/best-artworks-of-all-time) |
-| Indoor | Roboflow - indoor-gqdqw | [Dataset Match](https://universe.roboflow.com/indoor-gqdqw/my-first-project-79cwa) |
+| Indoor | Roboflow - indoor-gqdqw | [Dataset](https://universe.roboflow.com/indoor-gqdqw/my-first-project-79cwa) |
 | Art | Roboflow - pjs | [Dataset](https://universe.roboflow.com/pjs/art-yd7a8) |
 | Art | Roboflow - chayan | [Dataset](https://universe.roboflow.com/chayan/art-crhia) |
 | Acne Scars | Roboflow - deteksi-azzaq | [Dataset](https://universe.roboflow.com/deteksi-azzaq/acne-scars-u0lvb) |
