@@ -47,6 +47,8 @@ The original Blueprint dataset contained 2,661 images. The final dataset was exp
 | Testing | 1,362 | 10% |
 | Total | 13,611 | 100% |
 
+For the complete dataset inventory, original source links, and attribution, see [Dataset Documentation](data/README.md).
+
 The classes are `none` (unrelated imagery), `street_art` (graffiti, murals and urban artwork), and `tats` (tattoos on human skin). Validation and test sets each contain 454 images per class. Sources include Roboflow Universe, Kaggle, Zenodo and personally captured images. See [dataset documentation](data/README.md).
 
 ## 5. Results vs. Blueprint Targets
